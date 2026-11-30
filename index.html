@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سؤال بسيط</title>
+<title>شكراً لكِ 🌸</title>
 
 <style>
 * {
@@ -13,107 +14,74 @@
 }
 
 body {
-    font-family: Tahoma, sans-serif;
-    background: linear-gradient(135deg, #10172a, #253b63, #111827);
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    overflow: hidden;
+    font-family: Tahoma, sans-serif;
+    background: linear-gradient(135deg,#24152f,#633b69,#ad688b);
     color: white;
+}
+
+.flower {
+    position: absolute;
+    top: -50px;
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
 }
 
 .card {
-    width: 100%;
-    max-width: 430px;
-    padding: 35px 25px;
+    z-index: 2;
+    width: 90%;
+    max-width: 420px;
+    padding: 45px 25px;
     text-align: center;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
+    background: #ffffff18;
+    border: 1px solid #ffffff40;
     border-radius: 25px;
     backdrop-filter: blur(15px);
     box-shadow: 0 15px 50px #0005;
-    animation: appear 1s ease;
-}
-
-.icon {
-    font-size: 50px;
-    margin-bottom: 20px;
-}
-
-h1 {
-    font-size: 25px;
-    color: #80caff;
-    margin-bottom: 25px;
-}
-
-.question {
-    margin: 25px 0;
-}
-
-.question p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 15px;
-    color: #e1eaff;
-}
-
-button {
-    width: 48%;
-    padding: 13px 5px;
-    border: none;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-    margin: 3px 0;
-}
-
-.yes {
-    background: #55b8ff;
-    color: #10243b;
-}
-
-.no {
-    background: #ffffff18;
-    color: white;
-    border: 1px solid #ffffff40;
-}
-
-button:hover {
-    transform: translateY(-3px);
-    filter: brightness(1.15);
-}
-
-.result {
-    margin-top: 12px;
-    color: #8ed1ff;
-    font-size: 15px;
-    min-height: 22px;
-}
-
-hr {
-    border: none;
-    border-top: 1px solid #ffffff25;
-    margin: 25px 0;
-}
-
-.footer {
-    margin-top: 25px;
-    color: #9cabc3;
-    font-size: 12px;
+    animation: appear 1.5s ease;
 }
 
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(30px);
     }
     to {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+.icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #ffc6e2;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 2.2;
+    color: #fff0f7;
+}
+
+.roses {
+    font-size: 28px;
+    margin-top: 25px;
 }
 </style>
 </head>
@@ -121,41 +89,33 @@ hr {
 <body>
 
 <div class="card">
+    <div class="icon">💐</div>
 
-<div class="icon">📩</div>
+    <h1>شكراً الكي!</h1>
 
-<h1>عندي سؤالين صغيرين!</h1>
+    <p>
+        شكراً أيسااااننن وعاشت ايدكييي.
+        <br>
+        ما ردت اتعبكيي بس والله سحيتيني،
+        <br>
+        كتبتيه هسه علمود تدزيه🌝❤️.
+    </p>
 
-<div class="question">
-<p>أولاً، هل داومتي يوم الخميس اللي راح؟ 😊</p>
-
-<button class="yes" onclick="answer(1,'نعم، داومت')">نعم</button>
-<button class="no" onclick="answer(1,'لا، ما داومت')">لا</button>
-
-<div class="result" id="result1"></div>
-</div>
-
-<hr>
-
-<div class="question">
-<p>ثانياً، هل سجلتي ملاحظات دكتور فراس يوم الخميس؟ 📝</p>
-
-<button class="yes" onclick="answer(2,'نعم، سجلت')">نعم</button>
-<button class="no" onclick="answer(2,'لا، ما سجلت')">لا</button>
-
-<div class="result" id="result2"></div>
-</div>
-
-<div class="footer">
-اريد الملاحظات مال فراس 🙂
-</div>
-
+    <div class="roses">🌷 🌸 💗 🌸 🌷</div>
 </div>
 
 <script>
-function answer(number, message) {
-    document.getElementById("result" + number).innerText =
-        "إجابتك: " + message + " ✓";
+const flowers = ["🌸","🌷","🌹","🌺","💮","🌼"];
+
+for(let i = 0; i < 35; i++) {
+    let f = document.createElement("div");
+    f.className = "flower";
+    f.innerText = flowers[Math.floor(Math.random()*flowers.length)];
+    f.style.left = Math.random()*100 + "vw";
+    f.style.animationDuration = (5+Math.random()*8)+"s";
+    f.style.animationDelay = Math.random()*8+"s";
+    f.style.fontSize = (16+Math.random()*20)+"px";
+    document.body.appendChild(f);
 }
 </script>
 
