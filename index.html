@@ -1,302 +1,124 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Feeling ✨</title>
-
+<meta name="theme-color" content="#fff3f5">
+<title>باقة صغيرة إلكِ 💐</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Cairo', sans-serif;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    background:
-    radial-gradient(circle at 20% 20%,#744c91 0%,transparent 35%),
-    radial-gradient(circle at 80% 80%,#542e72 0%,transparent 35%),
-    linear-gradient(135deg,#100d1c,#241632,#120e20);
-    color: white;
-}
-
-/* خلفية النجوم */
-.stars {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    background-image:
-    radial-gradient(2px 2px at 20% 30%,#fff8,transparent),
-    radial-gradient(2px 2px at 70% 60%,#fff8,transparent),
-    radial-gradient(2px 2px at 40% 80%,#fff8,transparent),
-    radial-gradient(2px 2px at 90% 20%,#fff8,transparent);
-    background-size: 250px 250px;
-    animation: stars 15s linear infinite;
-}
-
-@keyframes stars {
-    from { background-position: 0 0; }
-    to { background-position: 250px 250px; }
-}
-
-/* الورود المتساقطة */
-.flower {
-    position: fixed;
-    top: -50px;
-    z-index: 1;
-    pointer-events: none;
-    animation: falling linear infinite;
-}
-
-@keyframes falling {
-    0% {
-        transform: translateY(-5vh) rotate(0deg);
-        opacity: 0;
-    }
-    15% { opacity: 0.9; }
-    100% {
-        transform: translateY(110vh) rotate(700deg);
-        opacity: 0;
-    }
-}
-
-/* البطاقة */
-.container {
-    position: relative;
-    z-index: 2;
-    width: 90%;
-    max-width: 480px;
-    padding: 45px 30px;
-    text-align: center;
-    border-radius: 30px;
-    background: rgba(255,255,255,0.07);
-    border: 1px solid rgba(255,255,255,0.16);
-    backdrop-filter: blur(22px);
-    box-shadow:
-    0 25px 80px #0007,
-    inset 0 1px 1px #ffffff20;
-    animation: entrance 1.2s ease;
-}
-
-@keyframes entrance {
-    from {
-        opacity: 0;
-        transform: translateY(40px) scale(.95);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-.tag {
-    display: inline-block;
-    padding: 7px 18px;
-    border-radius: 30px;
-    background: #d78acb20;
-    border: 1px solid #e6a8e650;
-    color: #f5c7ed;
-    font-size: 12px;
-    margin-bottom: 25px;
-    letter-spacing: 1px;
-}
-
-.icon {
-    font-size: 65px;
-    margin-bottom: 20px;
-    animation: floating 3s ease-in-out infinite;
-}
-
-@keyframes floating {
-    50% { transform: translateY(-10px); }
-}
-
-h1 {
-    font-size: 28px;
-    font-weight: 800;
-    color: #f5c4e9;
-    margin-bottom: 20px;
-}
-
-.description {
-    font-size: 17px;
-    line-height: 2.2;
-    color: #e6dbea;
-}
-
-.highlight {
-    display: block;
-    color: #ffbde7;
-    font-size: 22px;
-    font-weight: 800;
-    margin-top: 15px;
-    text-shadow: 0 0 20px #e879c955;
-}
-
-.buttons {
-    display: flex;
-    gap: 12px;
-    margin-top: 30px;
-}
-
-button {
-    flex: 1;
-    padding: 14px 8px;
-    border-radius: 14px;
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 700;
-    transition: .3s;
-}
-
-.yes {
-    background: linear-gradient(135deg,#e8a2d5,#b96bb9);
-    color: #29132d;
-    box-shadow: 0 8px 25px #d57bc944;
-}
-
-.no {
-    background: #ffffff12;
-    border: 1px solid #ffffff35;
-    color: white;
-}
-
-button:hover {
-    transform: translateY(-5px);
-    filter: brightness(1.15);
-}
-
-#response {
-    margin-top: 25px;
-    color: #ffc9e9;
-    font-size: 17px;
-    line-height: 2;
-    min-height: 45px;
-}
-
-.footer {
-    margin-top: 30px;
-    font-size: 11px;
-    color: #a99ab9;
-    letter-spacing: 1px;
-}
-
-.line {
-    width: 55px;
-    height: 3px;
-    border-radius: 10px;
-    background: #e9a5d8;
-    margin: 22px auto;
-}
-
-@media(max-width:400px) {
-    h1 { font-size: 24px; }
-    .container { padding: 35px 20px; }
-    .description { font-size: 15px; }
-}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
+:root{--rose:#d95f7c;--deep:#8f3451;--cream:#fff9f5;--ink:#543b45}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Cairo',sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#ffe2e9 0,transparent 30%),radial-gradient(circle at 85% 85%,#f9e8d8 0,transparent 32%),linear-gradient(135deg,#fff9f5,#fff0f3);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
+.card{width:min(100%,520px);text-align:center;padding:34px 25px 30px;border:1px solid #ffffffc9;border-radius:30px;background:#ffffffb8;box-shadow:0 24px 70px #9d53601c;backdrop-filter:blur(12px);position:relative;z-index:2;animation:appear .9s ease both}
+.eyebrow{font-size:12px;letter-spacing:2px;color:#b66b7e;font-weight:700}
+h1{font-family:'Amiri',serif;font-size:clamp(35px,8vw,49px);line-height:1.25;margin:8px 0 4px;color:var(--deep)}
+.sub{font-size:14px;color:#98727d;margin:0 0 4px}
+.bouquet{width:min(100%,330px);height:300px;margin:8px auto 5px;position:relative}
+.bouquet svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 14px 12px #9b52601c)}
+.intro{font-size:15px;line-height:2;color:#795965;margin:0 auto 19px;max-width:360px}
+button{border:0;border-radius:999px;padding:13px 25px;font:700 14px 'Cairo',sans-serif;cursor:pointer;color:white;background:linear-gradient(135deg,#e47d96,#bd4f70);box-shadow:0 9px 22px #ce668044;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 13px 26px #ce668055}
+button:active{transform:scale(.97)}
+.message{display:none;margin:22px auto 0;padding:18px 17px;border-radius:20px;background:#fff5f6;border:1px solid #f6dce2;animation:rise .6s ease both}
+.message.show{display:block}
+.message p{margin:0;font-family:'Amiri',serif;font-size:25px;line-height:1.8;color:#963e5c}
+.signature{font-size:12px;color:#b47b89;margin-top:8px}
+.footer{font-size:11px;color:#b99aa3;margin-top:22px}
+.petal{position:fixed;top:-30px;z-index:1;pointer-events:none;animation:fall linear forwards;opacity:.85}
+.sparkle{position:absolute;color:#d98aa0;font-size:18px;animation:twinkle 2s ease-in-out infinite}
+.s1{top:25px;right:10%}.s2{top:100px;left:7%;animation-delay:.7s}.s3{bottom:90px;right:8%;animation-delay:1.2s}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:.1}}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.75) rotate(20deg)}}
+@media(max-width:420px){.card{padding:27px 18px}.bouquet{height:265px}.message p{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
-
 <body>
-
-<div class="stars"></div>
-
-<div class="container">
-
-    <div class="tag">A LITTLE MESSAGE ✨</div>
-
-    <div class="icon">🤔</div>
-
-    <h1>بيني وبينكِ...</h1>
-
-    <div class="line"></div>
-
-    <p class="description">
-        تره عندي إحساس غريب...
-        <br>
-        إحساس يكول إنو راح ترجعين
-        <br>
-        للموقع مرة ثانية...
-    </p>
-
-    <span class="highlight">
-        صح لو لا؟ 😂
-    </span>
-
-    <div class="buttons">
-        <button class="yes" onclick="reply(1)">
-            أكيد 😂
-        </button>
-
-        <button class="no" onclick="reply(2)">
-            لا، مو صحيح 🙃
-        </button>
+<main>
+  <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">✦</span>
+  <section class="card">
+    <div class="eyebrow">A LITTLE BOUQUET FOR YOU</div>
+    <h1>لأنچ تستاهلين الورد 💗</h1>
+    <p class="sub">باقة صغيرة تحمل إلچ كلام حلو</p>
+    <div class="bouquet" aria-label="رسمة باقة ورد بألوان وردية">
+      <svg viewBox="0 0 340 300" role="img">
+        <defs>
+          <linearGradient id="wrap" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f4c8b8"/><stop offset="1" stop-color="#d98c91"/></linearGradient>
+          <linearGradient id="leaf" x1="0" x2="1"><stop stop-color="#8eaa82"/><stop offset="1" stop-color="#527d68"/></linearGradient>
+          <linearGradient id="pink" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffb7c8"/><stop offset="1" stop-color="#d94f7c"/></linearGradient>
+          <linearGradient id="cream" x1="0" x2="1"><stop stop-color="#fff0cf"/><stop offset="1" stop-color="#e8a66f"/></linearGradient>
+        </defs>
+        <!-- stems and leaves -->
+        <g fill="none" stroke="#63866d" stroke-width="4" stroke-linecap="round">
+          <path d="M169 248 Q155 170 98 86"/><path d="M172 248 Q172 165 170 72"/><path d="M177 248 Q198 165 247 94"/><path d="M168 246 Q125 177 62 139"/><path d="M177 246 Q225 185 284 143"/>
+        </g>
+        <g fill="url(#leaf)">
+          <path d="M119 164 Q74 125 65 159 Q91 190 119 164Z"/><path d="M204 165 Q245 122 260 151 Q237 185 204 165Z"/>
+          <path d="M145 198 Q103 176 100 207 Q121 229 145 198Z"/><path d="M194 203 Q229 174 244 199 Q225 226 194 203Z"/>
+          <path d="M153 135 Q119 102 113 127 Q128 151 153 135Z"/><path d="M194 132 Q224 97 234 123 Q220 148 194 132Z"/>
+        </g>
+        <!-- bouquet paper -->
+        <path d="M73 135 Q170 173 267 135 L211 282 Q170 299 129 282Z" fill="url(#wrap)" opacity=".94"/>
+        <path d="M73 135 Q170 178 267 135 L245 170 Q170 198 95 170Z" fill="#f9ded3"/>
+        <path d="M130 274 Q170 288 210 274 L193 299 Q170 306 147 299Z" fill="#c97882"/>
+        <path d="M165 273 Q171 258 179 273 L196 299 Q171 309 145 299Z" fill="#b85c78"/>
+        <!-- flowers -->
+        <g transform="translate(99 91)">
+          <g fill="url(#pink)">
+            <ellipse cy="-18" rx="13" ry="22"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(72)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(144)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(216)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(288)"/>
+          </g><circle r="10" fill="#f6c36d"/>
+        </g>
+        <g transform="translate(170 70)">
+          <g fill="#f5a9b8"><ellipse cy="-19" rx="14" ry="23"/><ellipse cy="-19" rx="14" ry="23" transform="rotate(60)"/><ellipse cy="-19" rx="14" ry="23" transform="rotate(120)"/><ellipse cy="-19" rx="14" ry="23" transform="rotate(180)"/><ellipse cy="-19" rx="14" ry="23" transform="rotate(240)"/><ellipse cy="-19" rx="14" ry="23" transform="rotate(300)"/></g><circle r="10" fill="#f7d17e"/>
+        </g>
+        <g transform="translate(247 98)">
+          <g fill="url(#cream)"><ellipse cy="-17" rx="13" ry="21"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(72)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(144)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(216)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(288)"/></g><circle r="9" fill="#c77b54"/>
+        </g>
+        <g transform="translate(62 139) scale(.78)">
+          <g fill="#e77d9a"><ellipse cy="-17" rx="13" ry="21"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(72)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(144)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(216)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(288)"/></g><circle r="9" fill="#f4c66e"/>
+        </g>
+        <g transform="translate(284 143) scale(.78)">
+          <g fill="#f4b6c4"><ellipse cy="-17" rx="13" ry="21"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(72)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(144)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(216)"/><ellipse cy="-17" rx="13" ry="21" transform="rotate(288)"/></g><circle r="9" fill="#f4c66e"/>
+        </g>
+        <path d="M141 256 Q170 239 199 256" fill="none" stroke="#fff0e9" stroke-width="5" stroke-linecap="round"/>
+      </svg>
     </div>
-
-    <div id="response"></div>
-
-    <div class="footer">
-        MADE WITH A LITTLE CURIOSITY 🌸
+    <p class="intro">مو كل الورد ينهدى حتى ينوصف جماله… مرات ينهدى حتى يذكّرچ إن أكو أحد يتمنالج كل التوفيق 🌷</p>
+    <button id="revealBtn" type="button">افتحي رسالتچ 💌</button>
+    <div class="message" id="message" aria-live="polite">
+      <p>غدًا أريدچ تجيبين خوش درجة، عمريي 🤍<br>وإن شاء الله تفرحين بالنتيجة وتكون أحلى مما تتمنين.</p>
+      <div class="signature">كل التوفيق إلچ… تستاهلين كل خير 🌸</div>
     </div>
-
-</div>
-
+    <div class="footer">صُنعت هذه الباقة بكثير من الودّ ✨</div>
+  </section>
+</main>
 <script>
-
-function reply(choice) {
-
-    const response = document.getElementById("response");
-
-    if(choice === 1) {
-        response.innerHTML =
-        "ههههه كنت متوقع هذا الشي بس تره مايبين يمي فتي للموقع او لا بس اذا فتي قولي حتى اعرف😂🌝";
-    } else {
-        response.innerHTML =
-        "خلينا نشوف إذا إحساسي صحيح لو لا 😂🌸";
-    }
-
+const btn=document.getElementById('revealBtn');
+const message=document.getElementById('message');
+let opened=false;
+btn.addEventListener('click',()=>{
+  opened=!opened;
+  message.classList.toggle('show',opened);
+  btn.textContent=opened?'خلي الورد يتناثر 🌸':'افتحي رسالتچ 💌';
+  if(opened) petals();
+});
+function petals(){
+  for(let i=0;i<24;i++){
+    const p=document.createElement('span');
+    p.className='petal';
+    p.textContent=['🌸','🌷','💗','✿'][Math.floor(Math.random()*4)];
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=(4+Math.random()*4)+'s';
+    p.style.fontSize=(14+Math.random()*16)+'px';
+    p.style.animationDelay=(Math.random()*1.5)+'s';
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),9000);
+  }
 }
-
-/* إنشاء الورود */
-
-const flowers = ["🌸","🌷","🌹","🌺","💮","🌼"];
-
-for(let i = 0; i < 35; i++) {
-
-    let flower = document.createElement("div");
-
-    flower.className = "flower";
-
-    flower.innerText =
-    flowers[Math.floor(Math.random()*flowers.length)];
-
-    flower.style.left = Math.random()*100 + "vw";
-
-    flower.style.animationDuration =
-    (6 + Math.random()*9) + "s";
-
-    flower.style.animationDelay =
-    Math.random()*10 + "s";
-
-    flower.style.fontSize =
-    (14 + Math.random()*20) + "px";
-
-    document.body.appendChild(flower);
-
-}
-
 </script>
-
 </body>
 </html>
