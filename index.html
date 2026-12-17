@@ -2,76 +2,218 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#170f24">
-<title>إلى شخص يستحق الراحة والاهتمام</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ِصباحح الخيرر سوسو 😚❤️</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
-:root{--bg:#120d1c;--pink:#ff8fb8;--soft:#ffd6e5;--muted:#c6b7ca;--glass:rgba(255,255,255,.075)}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:'Cairo',sans-serif;color:#fff;background:radial-gradient(circle at 15% 15%,#48213e 0,transparent 32%),radial-gradient(circle at 85% 75%,#26214c 0,transparent 34%),linear-gradient(135deg,#100b19,#1b1026 55%,#100d20);overflow-x:hidden}
-canvas{position:fixed;inset:0;pointer-events:none;z-index:0}
-.wrap{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
-.card{width:min(720px,100%);padding:clamp(24px,5vw,52px);border:1px solid rgba(255,255,255,.14);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.035));backdrop-filter:blur(18px);box-shadow:0 25px 90px #0007;text-align:center;animation:rise 1s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.eyebrow{color:var(--pink);font-size:.85rem;letter-spacing:2px;font-weight:700}
-.flower{font-size:58px;display:inline-block;filter:drop-shadow(0 0 20px #ff8fb877);animation:float 3s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-9px) rotate(5deg)}}
-h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.35;margin:12px 0;color:#fff}
-h1 span{color:var(--pink)}
-.lead{color:var(--muted);font-size:1.05rem;line-height:2;margin:0 auto 26px;max-width:560px}
-.rule{height:1px;background:linear-gradient(90deg,transparent,#ff9fc6aa,transparent);margin:26px 0}
-button{font:700 1rem 'Cairo',sans-serif;border:0;border-radius:999px;padding:13px 25px;cursor:pointer;transition:.25s}
-.primary{color:#321427;background:linear-gradient(135deg,#ffd3e3,#ff8fb8);box-shadow:0 8px 28px #ff8fb833}
-button:hover{transform:translateY(-3px);filter:brightness(1.06)}
-button:active{transform:scale(.98)}
-.message{display:none;text-align:right;line-height:2.15;color:#f9eaf1;font-size:1.02rem;background:rgba(12,8,19,.38);border:1px solid #ffb5d52b;border-radius:20px;padding:22px;margin-top:24px;animation:rise .6s ease both}
-.message.show{display:block}
-.message p{margin:0 0 12px}
-.signature{color:var(--pink);font-weight:800;text-align:left;margin-top:14px}
-.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
-.secondary{background:var(--glass);color:#ffe7f0;border:1px solid #ffffff25}
-.note{font-size:.78rem;color:#a99aae;margin-top:25px}
-#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#fff;color:#301629;padding:10px 18px;border-radius:30px;transition:.3s;z-index:5;font-size:.9rem}
-#toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:480px){.card{border-radius:24px}.message{padding:17px}.lead{font-size:.96rem}}
+body{
+margin:0;
+font-family:Tahoma,Arial;
+color:white;
+overflow:hidden;
+background:linear-gradient(160deg,#211b3b,#704b70,#d38b91);
+transition:background 3s;
+}
+body.day{
+background:linear-gradient(180deg,#72c8e8,#f8b5a2,#ffe2a3);
+}
+.scene{
+height:100dvh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+padding:20px;
+}
+.sun{
+position:absolute;
+width:125px;
+height:125px;
+border-radius:50%;
+background:#ffdc69;
+box-shadow:0 0 60px #ffe17b,0 0 120px #ffb84e;
+bottom:-150px;
+transition:bottom 4s ease;
+}
+.day .sun{bottom:58%}
+.cloud{
+position:absolute;
+font-size:65px;
+opacity:.7;
+animation:cloud 13s infinite alternate ease-in-out;
+}
+.c1{top:12%;left:5%}
+.c2{top:22%;right:5%;animation-delay:2s}
+@keyframes cloud{
+to{transform:translateX(55px)}
+}
+.content{
+position:relative;
+z-index:3;
+max-width:500px;
+width:100%;
+}
+h1{font-size:30px;line-height:1.8}
+p{line-height:2.1}
+button{
+border:0;
+padding:15px 25px;
+border-radius:30px;
+background:#fff0dc;
+color:#a44e65;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+margin:8px;
+box-shadow:0 5px 20px #0002;
+transition:.3s;
+}
+button:active{transform:scale(.94)}
+.envelope{
+font-size:85px;
+cursor:pointer;
+animation:bounce 2s infinite;
+}
+@keyframes bounce{
+50%{transform:translateY(-12px)}
+}
+.hidden{display:none!important}
+#letter{
+background:#fff8ee;
+color:#9c5269;
+padding:22px;
+border-radius:22px;
+box-shadow:0 10px 40px #0002;
+animation:appear 1s;
+}
+@keyframes appear{
+from{opacity:0;transform:scale(.7)}
+to{opacity:1;transform:scale(1)}
+}
+#message{
+min-height:85px;
+font-size:19px;
+font-weight:bold;
+line-height:2;
+transition:opacity .3s;
+}
+.small{font-size:13px;opacity:.8}
+.heart{
+position:absolute;
+bottom:-40px;
+animation:float 6s linear forwards;
+pointer-events:none;
+}
+@keyframes float{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.footer{
+position:absolute;
+bottom:12px;
+font-size:12px;
+color:white;
+z-index:4;
+}
 </style>
 </head>
 <body>
-<canvas id="petals"></canvas>
-<main class="wrap">
-<section class="card">
-  <div class="eyebrow">رسالة صغيرة… واهتمام كبير</div>
-  <div class="flower" aria-hidden="true">🌷</div>
-  <h1>إلى <span>أجمل إنسانة</span></h1>
-  <p class="lead">أعرف أن يومچ كان طويل ومتعب، وبين الشغل وتقارير الدكتور فراس يمكن ما بقى عندچ طاقة لأي شي… لذلك حبيت أترك لج هالمساحة الصغيرة حتى تبتسمين.</p>
-  <button class="primary" id="reveal">افتحي رسالتكيي يقلبييي انتيي💗❣️🫂 ✨</button>
-  <div class="message" id="message" aria-live="polite">
-    <p>أدري اليوم تعبكيي مو قليل، وأعرف شكد الشغل والتقارير ممكن اخذوو من وقتكيي وراحتكيي. بس أتمنى تتذكرين انو اكو شخصص يهتمم لتعبكيي يعمريي🫂❣️؛ من حقكي ترتاحين، وتاخذين وقتكيي يقلبيي 💗.</p>
-    <p>سويت هل موقع محاولةة لزع ابتسامة لطيفةة مثلكيي يقلبييي انتيي، بسس مرة الخخ يعمريي قليلي عدكي واجببب حبيبتيي انتيي❣️🫂. لا تضغطين على نفسچ أكثر من اللازم، يعمرييي انتيي
-فدييت قلبكيي 💗🌝</p>
-    <p>وأني؟ أتمنى أكون سبب بسيط يخفف عنكيي تعب اليوم، ولو بكلمة. وجودچ غالي، وراحتچ تهمني، وأتمنى باچر يكون يومكيي احسن وأجمل من اليوم يعمريي. ❤️</p>
-    <div class="signature">من شخص يتمنى الكيي كل الخير ويحبكييي❣️ 🤍</div>
-  </div>
-  <div class="actions">
-    <button class="secondary" id="more">انثرلج ورودد 🌸</button>
-    <button class="secondary" id="copy">نسخ الرسالة</button>
-  </div>
-  <div class="rule"></div>
-  <div class="note">صُممت هذه الصفحة خصيصاً حتى تكون استراحة لشخصص عزيز على قلبييي سوسو❣️❣️.</div>
-</section>
-</main>
-<div id="toast">فديتت قلبييي سوسو الي تنسخ الرسالةة 🫂❣️</div>
+<div class="scene">
+
+<div class="sun"></div>
+<div class="cloud c1">☁️</div>
+<div class="cloud c2">☁️</div>
+
+<div class="content">
+
+<div id="intro">
+<h1>💗اشونكييي قلبييي انتيييي 💗</h1>
+<p>😚رسالةة بسيطةة😚</p>
+<div class="envelope" onclick="openLetter()">💌</div>
+<button onclick="openLetter()">افتحي رسالتكييِ ❤️</button>
+<p class="small">💗🌝دوسي على الظرف يعمرييي🌝💗 </p>
+</div>
+
+<div id="letter" class="hidden">
+<h2>إلى حبيبتيي سوسو🌝 ❤️</h2>
+<p>هذه تعويضض بسيطط عن البارحهه يعمريي مححح😚😚💗</p>
+<button onclick="startMorning()">دوسي هونيي🌝 ☀️</button>
+</div>
+
+<div id="morning" class="hidden">
+<h1>صباح الخير يا أجمل شخص بحياتيي❤️</h1>
+<p style="font-size:21px">
+الشمس مالها دخل بلصباححح🌝...
+<br>
+الصبااححح يبدييي وقتت ماتقعدينن يعمريي لاننكيي احلىى من الشمسسس واقواهاا نووررر يانوررر قلبييي انتيي محح😚🌝🌷
+</p>
+<div id="message">
+صباحي ما يحلىِ بدونكييي يعمرييي❤️
+</div>
+<button onclick="nextMessage()"> دوسيي علىى الكملة 💕</button>
+<p class="small">دوسي على الشاشة حتىً انثر قلوبب بلصفحة ✨</p>
+</div>
+
+</div>
+
+<div class="footer">صباحي أنتِ، والباقي مجرد تفاصيل 🌝❤️</div>
+</div>
+
 <script>
-const reveal=document.getElementById('reveal'), message=document.getElementById('message');
-reveal.addEventListener('click',()=>{message.classList.add('show');reveal.textContent='أتمنى وصلتچ ابتسامة يقلبيي ❤️';});
-const canvas=document.getElementById('petals'),ctx=canvas.getContext('2d');let w,h,petals=[];
-function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;petals=Array.from({length:42},()=>({x:Math.random()*w,y:Math.random()*h,s:3+Math.random()*5,v:.5+Math.random()*1.3,a:Math.random()*6.28,dr:(Math.random()-.5)*.018}))}
-function draw(){ctx.clearRect(0,0,w,h);for(const p of petals){p.y+=p.v;p.x+=Math.sin(p.a)*.7;p.a+=p.dr;if(p.y>h+12){p.y=-12;p.x=Math.random()*w}ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillStyle=`rgba(255, ${145+Math.floor(Math.random()*45)}, ${185+Math.floor(Math.random()*45)}, .58)`;ctx.beginPath();ctx.ellipse(0,0,p.s,p.s*1.7,.4,0,Math.PI*2);ctx.fill();ctx.restore()}requestAnimationFrame(draw)}
-addEventListener('resize',resize);resize();draw();
-document.getElementById('more').addEventListener('click',()=>{for(let i=0;i<12;i++)petals.push({x:Math.random()*w,y:-10,s:4+Math.random()*5,v:1+Math.random()*2,a:Math.random()*6.28,dr:(Math.random()-.5)*.02});});
-document.getElementById('copy').addEventListener('click',async()=>{const text=message.innerText.trim()||'أعرف أن يومچ كان طويل ومتعب... أتمنى لج  الراحة وكل الخير يعمرييي انتييي ❤️';try{await navigator.clipboard.writeText(text);toast()}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast()}});
-function toast(){const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+let messages=[
+"لو كان للصباح عنوان، لكان ايساننن🌝😚ِ ❤️",
+"أجمل إشراقة عندي هي رسالة منكييي يعمريي🌝😚💗🫂ِ.",
+"ان شاءالله يكوننن كدرتت افرحح وجكيي الحلوو من الصبحح🌸",
+"ومرةة الخخ اقولهااا صباحح الخيرر يعمريي و يقلبيي انتييي🌝💗",
+"احلىى شييي دخل حياتي ب 2026 هوه انتيي تعرفيين لو لااا🌝.",
+"ان شاءالله تجاوبين ب امتحاننن اليوممم يعمريي انتيي محح😚",
+"وهاي بلهجتيي قباننن وجكيي اشقد حلوو وقبانن قلبكيي ويي دادا 🌝🫂😚😚."
+];
+
+let index=0;
+
+function openLetter(){
+document.getElementById("intro").classList.add("hidden");
+document.getElementById("letter").classList.remove("hidden");
+}
+
+function startMorning(){
+document.body.classList.add("day");
+document.getElementById("letter").classList.add("hidden");
+document.getElementById("morning").classList.remove("hidden");
+for(let i=0;i<35;i++){
+setTimeout(createHeart,i*140);
+}
+}
+
+function nextMessage(){
+index=(index+1)%messages.length;
+let el=document.getElementById("message");
+el.style.opacity=0;
+setTimeout(()=>{
+el.textContent=messages[index];
+el.style.opacity=1;
+},300);
+createHeart();
+}
+
+function createHeart(){
+let h=document.createElement("div");
+h.className="heart";
+h.textContent=["❤️","💕","🌸","✨","🦋"][Math.floor(Math.random()*5)];
+h.style.left=Math.random()*100+"%";
+h.style.fontSize=(18+Math.random()*22)+"px";
+h.style.animationDuration=(4+Math.random()*4)+"s";
+document.querySelector(".scene").appendChild(h);
+setTimeout(()=>h.remove(),8000);
+}
+
+document.querySelector(".scene").addEventListener("click",e=>{
+if(e.target.tagName!=="BUTTON" && !e.target.classList.contains("envelope")){
+createHeart();
+}
+});
 </script>
 </body>
 </html>
